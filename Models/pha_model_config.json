@@ -1,0 +1,6 @@
+{
+  "features": ["a", "e", "q", "i", "ad", "n", "om_sin", "om_cos", "w_sin", "w_cos", "ma_sin", "ma_cos", "rms"],
+  "lr_threshold": 0.9,
+  "rf_threshold": 0.82,
+  "positive_label": 1
+}

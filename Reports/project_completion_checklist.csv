@@ -1,0 +1,10 @@
+Task,Status
+Dataset inspection and EDA,Completed previously
+Preprocessing and feature engineering,Completed previously
+PHA Logistic Regression,Completed previously
+PHA Random Forest,Completed previously
+PHA threshold selection and held-out test evaluation,Completed previously
+Diameter regression model comparison,To complete / verify by rerunning Notebook 04
+Final model selection and diagnostics,Pending
+Saved models and reproducible inference workflow,Partially complete
+README and final project report,Pending

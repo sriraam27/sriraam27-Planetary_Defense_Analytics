@@ -1,0 +1,26 @@
+{
+  "selected_model": "Random Forest",
+  "features": [
+    "a",
+    "e",
+    "q",
+    "i",
+    "ad",
+    "n",
+    "om_sin",
+    "om_cos",
+    "w_sin",
+    "w_cos",
+    "ma_sin",
+    "ma_cos",
+    "rms",
+    "H",
+    "albedo"
+  ],
+  "target": "diameter",
+  "target_unit": "km",
+  "data_source": "diameter_train.csv + diameter_test.csv",
+  "validation_selection_metric": "MAE_km",
+  "random_state": 42,
+  "sklearn_version": "1.6.1"
+}
